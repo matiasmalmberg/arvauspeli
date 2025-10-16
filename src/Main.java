@@ -8,13 +8,22 @@ public class Main {
         String vastaus = "Matias";
 
         while (true) {
-            System.out.println("Arvaa nimi.");
+            System.out.println("Arvaa nimi, jos haluat lopettaa kirjoita loppu.");
 
             String arvaus = myObj.nextLine();
+
+            if (arvaus .equalsIgnoreCase("loppu")) {
+
+                System.out.println("Arvasit " + counter + " kertaa." );
+                break;
+            }
+
             counter++;
 
             if (arvaus.equals(vastaus)) {
+                
                 System.out.println("Onnittelut arvasit oikein");
+                System.out.println("Arvasit " + counter + " kertaa." );
                 break;
             }
         }
